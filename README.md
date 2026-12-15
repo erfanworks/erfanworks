@@ -65,15 +65,15 @@ An app blocker and focus app for iOS & Android, built with Flutter and Riverpod.
 
 [Source](https://github.com/erfanworks/locked-in-riverpod)
 
-### 🚗 P2P Car Rental App — DriveHub
+### 🚗 GoGreenMatrix Travel — P2P Vehicle Booking (Malaysia)
 
-A dual-role (host & renter) car rental and booking app.
+Malaysia's dual-role vehicle booking platform — **live on the App Store**. Renters book cars, MPVs, SUVs, vans, buses, and motorcycles (self-drive or with a driver); hosts list vehicles and earn.
 
-- **KYC document upload** flows and host/renter account modes
-- **Dynamic pricing** with booking calendars and host insight charts
-- Google Maps, geolocation, ratings, and full booking management
+- **Dual-role marketplace** — renter & host experiences in one Flutter codebase (GetX)
+- **Host earnings dashboard** with booking-growth analytics, KYC verification, and APAD compliance flows
+- Google Maps pickup flows, dynamic date-based pricing, and full booking lifecycle management
 
-[Source](https://github.com/erfanworks/drivehub)
+[📱 App Store](https://apps.apple.com/us/app/gogreenmatrix-travel/id6761647571) · [Source](https://github.com/erfanworks/gogreenmatrix-travel)
 
 ### More Projects
 
