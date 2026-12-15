@@ -1,65 +1,132 @@
-𝐇𝐢, 𝐈'𝐦 𝐄𝐫𝐟𝐚𝐧 👋
+# Hi, I'm Md. Erfan Hasnat 👋
 
-𝗙𝗹𝘂𝘁𝘁𝗲𝗿 & 𝗠𝗼𝗯𝗶𝗹𝗲 𝗔𝗽𝗽 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 | 𝗶𝗢𝗦 & 𝗔𝗻𝗱𝗿𝗼𝗶𝗱
+**Flutter Developer | iOS & Android Apps | Full-Cycle Product Dev**
 
-I build mobile applications that solve real problems - from turning product ideas into polished apps to improving existing products with reliable features and native platform integrations.
+Many app projects fail not because the idea is bad, but because turning an idea into a reliable, scalable product takes the right technical decisions — from UI/UX to development, integration, testing, and launch. I'm a Software Engineer and Flutter App Developer with **5 years of professional experience** building high-quality iOS and Android applications. I specialize in converting product ideas, Figma designs, and business requirements into complete mobile products.
 
-My primary focus is Flutter and Dart, with hands-on experience working across iOS and Android, Firebase, APIs, and platform-specific functionality.
+📱 **Focus Key – Stay Focused** is live on the App Store — built with Flutter, iOS FamilyControls/ManagedSettings, and NFC-based unlocking.
 
-I care about clean implementation, thoughtful user experiences, and delivering apps that are ready for real users.
+<p>
+  <a href="https://apps.apple.com/app/focus-key-stay-focused/id6775448452">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="40" />
+  </a>
+  <a href="https://shawon-flutter.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.upwork.com/freelancers/~0195c4912b0e4b973f">
+    <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
+  </a>
+</p>
 
-𝗪𝗵𝗮𝘁 𝗜 𝗗𝗼
+## About Me
 
-📱 Mobile App Development - Cross-platform applications with Flutter for iOS and Android.
-🔌 Native Integrations - Platform-specific functionality, including NFC and iOS Family Controls.
-🔥 Backend & APIs - Firebase integration, REST APIs, authentication, and app data workflows.
-🛠️ Existing App Development - Bug fixing, feature development, maintenance, and performance improvements.
-🚀 App Delivery - Build configuration, testing, and App Store and Google Play release workflows.
+- 🔭 Currently building mobile products with deep native integrations — focus tools, NFC flows, and platform-specific features
+- 📱 Specialty: Flutter apps that need real platform work — NFC, Apple FamilyControls & ManagedSettings, platform channels
+- 🔥 Backend: Firebase (Auth, Cloud Firestore, Cloud Functions, FCM), REST APIs, and third-party SDK integration
+- 💳 Payments & maps: Stripe, in-app purchases, push notifications, and Google Maps integration
+- 🚀 I handle the full delivery cycle: build configuration, testing, and App Store / Google Play releases
+- 💬 Ask me about: Flutter, Dart, native iOS/Android integration, and store release workflows
+- 📍 Based in Cox's Bazar, Bangladesh
 
-𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸
+## What I Do
 
-Mobile Development
-Flutter · Dart · Native iOS & Android Integrations
+- **Full-cycle Flutter app development** for iOS & Android — from concept to launch
+- **Figma to Flutter** development with pixel-perfect, responsive UI
+- **Scalable app architecture** using Clean Architecture, BLoC, Riverpod, and GetX
+- **Firebase, REST APIs,** and third-party SDK integration
+- **Stripe, in-app purchases, push notifications,** and maps integration
+- **Native device features,** including NFC and platform-specific functionality
+- **App optimization, bug fixing, testing, deployment,** and Play Store / App Store publishing
 
-Backend & APIs
-Firebase · REST APIs · Authentication · Push Notifications
+My approach is simple: understand the business problem, choose the right technical structure, build a maintainable product, and communicate clearly at every stage.
 
-Platform-Specific Features
-NFC · Apple FamilyControls · ManagedSettings
+## Featured Work
 
-Tools & Workflow
-Git · GitHub · Xcode · Android Studio · App Store Connect · Google Play Console
+### 📱 Focus Key – Stay Focused
 
-𝗦𝗲𝗹𝗲𝗰𝘁𝗲𝗱 𝗪𝗼𝗿𝗸
+A focus app that helps users manage distractions through app restrictions and focus sessions — live on the App Store.
 
-Focus Key - Stay Focused
+- Integrated **iOS FamilyControls & ManagedSettings** for app shielding and restriction flows, with DeviceActivity and Shield app extensions
+- Built **NFC-based unlocking** and push notification workflows
+- Handled testing, deployment, and the **App Store release**
 
-A mobile application focused on helping users manage distractions through app restrictions and focus sessions.
+[View on the App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452) · [Source & case study](https://github.com/erfanworks/focus-key-nfc-app)
 
-Worked on Flutter application development and platform-specific functionality.
-Integrated iOS Family Controls and ManagedSettings.
-Worked on NFC-based unlocking and push notifications.
-Contributed to app testing, deployment, and App Store release workflows.
+### 🔒 Locked In: App Blocker & Focus App
 
-🔗 View on the App Store- https://apps.apple.com/app/focus-key-stay-focused/id6775448452
+An app blocker and focus app for iOS & Android, built with Flutter and Riverpod.
 
-More Projects
+- Native **iOS Screen Time shielding** (ShieldConfig / ShieldMonitor extensions)
+- **Stripe** payments, Firebase messaging, and scheduled local notifications
+- Clean feature-based architecture with Riverpod, go_router, and dependency injection
 
-Explore my portfolio for additional mobile applications and development work.
+[Source](https://github.com/erfanworks/locked-in-riverpod)
 
-🌐 Portfolio Website
+### 🚗 P2P Car Rental App — DriveHub
 
-𝗔 𝗟𝗶𝘁𝘁𝗹𝗲 𝗔𝗯𝗼𝘂𝘁 𝗠𝗲
+A dual-role (host & renter) car rental and booking app.
 
-💡 I enjoy solving practical engineering problems and working with platform-specific mobile features.
-🤝 I value clear communication, maintainable code, and collaborative development.
-🌱 I continuously work on improving my engineering skills and building better mobile experiences.
+- **KYC document upload** flows and host/renter account modes
+- **Dynamic pricing** with booking calendars and host insight charts
+- Google Maps, geolocation, ratings, and full booking management
 
-𝗟𝗲𝘁'𝘀 𝗖𝗼𝗻𝗻𝗲𝗰𝘁
+[Source](https://github.com/erfanworks/drivehub)
 
-I'm open to connecting with developers, product teams, and businesses working on meaningful mobile products.
+### More Projects
 
-🌐 Portfolio- https://shawon-flutter.vercel.app
-💼 LinkedIn- https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a
+| Project | What it proves | Links |
+| :--- | :--- | :--- |
+| **Lexora – English Dictionary** | Fully offline dictionary app — fast search, pronunciation (TTS), translation, GetX | [Repo](https://github.com/erfanworks/lexora-dictionary-app) |
+| **Petriks** | Social connection app with real-time messaging powered by Socket.IO | [Repo](https://github.com/erfanworks/petriks-social-app) |
+| **Don't Touch The Future** | Minimalist arcade game built with Flutter + Flame — "your past is chasing you" | [Repo](https://github.com/erfanworks/dont-touch-the-future) |
+| **Bachelor Khata** | Shared expense & mess management app with Firebase Auth and Firestore | [Repo](https://github.com/erfanworks/bachelor-khata) |
 
-𝘽𝙪𝙞𝙡𝙙𝙞𝙣𝙜 𝙩𝙝𝙤𝙪𝙜𝙝𝙩𝙛𝙪𝙡 𝙢𝙤𝙗𝙞𝙡𝙚 𝙚𝙭𝙥𝙚𝙧𝙞𝙚𝙣𝙘𝙚𝙨, 𝙤𝙣𝙚 𝙛𝙚𝙖𝙩𝙪𝙧𝙚 𝙖𝙩 𝙖 𝙩𝙞𝙢𝙚.
+## Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white" alt="iOS" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
+</p>
+
+**State management & architecture:** BLoC · Riverpod · GetX · Clean Architecture
+**Native & platform:** NFC · Apple FamilyControls · ManagedSettings · DeviceActivity · Platform Channels · Kotlin/Swift
+**Backend & services:** Firebase Auth · Cloud Firestore · Cloud Functions · FCM Push Notifications · REST APIs · Socket.IO / WebRTC realtime
+**Payments & maps:** Stripe · In-App Purchases · Google Maps
+**Design & release:** Figma-to-Flutter · App Store Connect · Google Play Console
+
+## Native Integrations — My Specialty
+
+Most Flutter apps stop at the Dart layer. My work goes deeper:
+
+- **FamilyControls, ManagedSettings & DeviceActivity (iOS)** — authorization flows, app shields, and restriction management from Flutter, including Shield and DeviceActivityMonitor app extensions
+- **NFC** — tag-based unlocking and verification flows on real devices
+- **Platform channels** — bridging Flutter with Swift/Kotlin when the platform demands it
+
+## GitHub Activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=erfanworks&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+</p>
+
+## Let's Connect
+
+If you are a startup, business owner, or entrepreneur looking for a Flutter developer who can take ownership of your app from concept to launch, let's discuss your project.
+
+- 🌐 Portfolio: [shawon-flutter.vercel.app](https://shawon-flutter.vercel.app)
+- 💼 LinkedIn: [Md. Erfan Hasnat](https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a)
+- 🟢 Upwork: [Hire me on Upwork](https://www.upwork.com/freelancers/~0195c4912b0e4b973f) · [Book a consultation](https://www.upwork.com/services/consultation/development-it-md-erfan-2122366364959718719)
+- 📱 Focus Key: [App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452)
+
+---
+
+*Building thoughtful mobile experiences, one feature at a time.*
