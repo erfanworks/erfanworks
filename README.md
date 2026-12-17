@@ -1,10 +1,10 @@
 # Hi, I'm Md. Erfan Hasnat 👋
 
-**Flutter Developer | iOS & Android Apps | Full-Cycle Product Dev**
+**Flutter Developer | iOS and Android Apps**
 
-Many app projects fail not because the idea is bad, but because turning an idea into a reliable, scalable product takes the right technical decisions — from UI/UX to development, integration, testing, and launch. I'm a Software Engineer and Flutter App Developer with **5 years of professional experience** building high-quality iOS and Android applications. I specialize in converting product ideas, Figma designs, and business requirements into complete mobile products.
+I'm a Flutter developer based in Dhaka, Bangladesh. I've spent 5 years building mobile apps for iOS and Android. I turn Figma designs and product ideas into working apps that people can download and use.
 
-📱 **Focus Key – Stay Focused** is live on the App Store and Google Play — built with Flutter, iOS FamilyControls/ManagedSettings, and NFC-based unlocking.
+📱 **Focus Key - Stay Focused** is live on the App Store and Google Play. I built it with Flutter. It uses iOS FamilyControls and ManagedSettings to block apps, and NFC tags to unlock focus sessions.
 
 <p>
   <a href="https://apps.apple.com/app/focus-key-stay-focused/id6775448452">
@@ -23,66 +23,66 @@ Many app projects fail not because the idea is bad, but because turning an idea 
 
 ## About Me
 
-- 🔭 Currently building mobile products with deep native integrations — focus tools, NFC flows, and platform-specific features
-- 📱 Specialty: Flutter apps that need real platform work — NFC, Apple FamilyControls & ManagedSettings, platform channels
-- 🔥 Backend: Firebase (Auth, Cloud Firestore, Cloud Functions, FCM), REST APIs, and third-party SDK integration
-- 💳 Payments & maps: Stripe, in-app purchases, push notifications, and Google Maps integration
-- 🚀 I handle the full delivery cycle: build configuration, testing, and App Store / Google Play releases
-- 💬 Ask me about: Flutter, Dart, native iOS/Android integration, and store release workflows
+- 🔭 Right now I'm building apps that need native features, like focus tools and NFC flows
+- 📱 I do a lot of work with NFC, Apple FamilyControls and ManagedSettings, and platform channels
+- 🔥 For backend work I use Firebase (Auth, Cloud Firestore, Cloud Functions, FCM) and REST APIs
+- 💳 I also work with Stripe, in-app purchases, push notifications, and Google Maps
+- 🚀 I handle build setup, testing, and App Store and Google Play releases
+- 💬 Happy to talk about Flutter, Dart, native iOS and Android work, and store releases
 - 📍 Based in Dhaka, Bangladesh
 
 ## What I Do
 
-- **Full-cycle Flutter app development** for iOS & Android — from concept to launch
-- **Figma to Flutter** development with pixel-perfect, responsive UI
-- **Scalable app architecture** using Clean Architecture, BLoC, Riverpod, and GetX
-- **Firebase, REST APIs,** and third-party SDK integration
-- **Stripe, in-app purchases, push notifications,** and maps integration
-- **Native device features,** including NFC and platform-specific functionality
-- **App optimization, bug fixing, testing, deployment,** and Play Store / App Store publishing
+- **Flutter app development** for iOS and Android
+- **Figma to Flutter** builds with responsive layouts
+- **App structure** with Clean Architecture, BLoC, Riverpod, and GetX
+- **Firebase and REST APIs,** plus third-party SDKs
+- **Stripe, in-app purchases, push notifications,** and maps
+- **Native features** like NFC and other device tools
+- **Fixing bugs, testing, and publishing** to the App Store and Google Play
 
-My approach is simple: understand the business problem, choose the right technical structure, build a maintainable product, and communicate clearly at every stage.
+I like to keep it simple. I first understand the problem, pick a structure that fits, build the app in small steps, and keep you updated as I go.
 
 ## Featured Work
 
-### 📱 Focus Key – Stay Focused
+### 📱 Focus Key - Stay Focused
 
-A focus app that helps users manage distractions through app restrictions and focus sessions — live on the App Store and Google Play.
+A focus app that blocks distracting apps during focus sessions. It's live on the App Store and Google Play.
 
-- Integrated **iOS FamilyControls & ManagedSettings** for app shielding and restriction flows, with DeviceActivity and Shield app extensions
-- Built **NFC-based unlocking** and push notification workflows
-- Handled testing, deployment, and the **App Store and Google Play releases**
+- I used **iOS FamilyControls and ManagedSettings** for app shielding, with DeviceActivity and Shield extensions
+- I built **NFC unlocking** so you tap a tag to end a session, plus push notifications
+- I handled testing and the **App Store release**
 
-[View on the App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452) · [Google Play](https://play.google.com/store/apps/details?id=com.focuskey.myapp) · [Source & case study](https://github.com/erfanworks/focus-key-nfc-app)
+[View on the App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452) · [Source and case study](https://github.com/erfanworks/focus-key-nfc-app)
 
-### 🔒 Locked In: App Blocker & Focus App
+### 🔒 Locked In: App Blocker and Focus App
 
-An app blocker and focus app for iOS & Android, built with Flutter and Riverpod.
+An app blocker and focus app for iOS and Android. I built it with Flutter and Riverpod. This is my own project.
 
-- Native **iOS Screen Time shielding** (ShieldConfig / ShieldMonitor extensions)
+- Native **iOS Screen Time shielding** with ShieldConfig and ShieldMonitor extensions
 - **Stripe** payments, Firebase messaging, and scheduled local notifications
-- Clean feature-based architecture with Riverpod, go_router, and dependency injection
+- Feature-based structure with Riverpod, go_router, and dependency injection
 
 [Source](https://github.com/erfanworks/locked-in-riverpod)
 
-### 🚗 GoGreenMatrix Travel — P2P Vehicle Booking (Malaysia)
+### 🚗 GoGreenMatrix Travel - P2P Vehicle Booking (Malaysia)
 
-Malaysia's dual-role vehicle booking platform — **live on the App Store**. Renters book cars, MPVs, SUVs, vans, buses, and motorcycles (self-drive or with a driver); hosts list vehicles and earn.
+GoGreenMatrix Travel is a vehicle booking app for Malaysia. It's **live on the App Store and Google Play**. Renters can book cars, MPVs, SUVs, vans, buses, and motorcycles, with or without a driver. Hosts list their vehicles and earn money from bookings.
 
-- **Dual-role marketplace** — renter & host experiences in one Flutter codebase (GetX)
-- **Host earnings dashboard** with booking-growth analytics, KYC verification, and APAD compliance flows
-- Google Maps pickup flows, dynamic date-based pricing, and full booking lifecycle management
+- **Two roles in one app** - renters and hosts use the same Flutter codebase (GetX)
+- **Host dashboard** that shows earnings and booking growth, with KYC checks and APAD compliance steps
+- Google Maps pickup flows, pricing that changes by date, and booking steps from request to trip end
 
 [📱 App Store](https://apps.apple.com/us/app/gogreenmatrix-travel/id6761647571) · [Source](https://github.com/erfanworks/gogreenmatrix-travel)
 
 ### More Projects
 
-| Project | What it proves | Links |
+| Project | About | Links |
 | :--- | :--- | :--- |
-| **Lexora – English Dictionary** | Fully offline dictionary app — fast search, pronunciation (TTS), translation, GetX | [Repo](https://github.com/erfanworks/lexora-dictionary-app) |
-| **Petriks** | Social connection app with real-time messaging powered by Socket.IO | [Repo](https://github.com/erfanworks/petriks-social-app) |
-| **Don't Touch The Future** | Minimalist arcade game built with Flutter + Flame — "your past is chasing you" | [Repo](https://github.com/erfanworks/dont-touch-the-future) |
-| **Bachelor Khata** | Shared expense & mess management app with Firebase Auth and Firestore | [Repo](https://github.com/erfanworks/bachelor-khata) |
+| **Lexora - English Dictionary** | Offline dictionary app with fast search, text-to-speech pronunciation, and translation. Built with GetX. | [Repo](https://github.com/erfanworks/lexora-dictionary-app) |
+| **Petriks** | Social app with real-time chat built on Socket.IO | [Repo](https://github.com/erfanworks/petriks-social-app) |
+| **Don't Touch The Future** | Small arcade game built with Flutter and Flame. Your past chases you. | [Repo](https://github.com/erfanworks/dont-touch-the-future) |
+| **Bachelor Khata** | Shared expense and mess management app with Firebase Auth and Firestore | [Repo](https://github.com/erfanworks/bachelor-khata) |
 
 ## Tech Stack
 
@@ -98,19 +98,19 @@ Malaysia's dual-role vehicle booking platform — **live on the App Store**. Ren
   <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
 </p>
 
-**State management & architecture:** BLoC · Riverpod · GetX · Clean Architecture
-**Native & platform:** NFC · Apple FamilyControls · ManagedSettings · DeviceActivity · Platform Channels · Kotlin/Swift
-**Backend & services:** Firebase Auth · Cloud Firestore · Cloud Functions · FCM Push Notifications · REST APIs · Socket.IO / WebRTC realtime
-**Payments & maps:** Stripe · In-App Purchases · Google Maps
-**Design & release:** Figma-to-Flutter · App Store Connect · Google Play Console
+**State management and architecture:** BLoC · Riverpod · GetX · Clean Architecture
+**Native and platform:** NFC · Apple FamilyControls · ManagedSettings · DeviceActivity · Platform Channels · Kotlin/Swift
+**Backend and services:** Firebase Auth · Cloud Firestore · Cloud Functions · FCM Push Notifications · REST APIs · Socket.IO / WebRTC realtime
+**Payments and maps:** Stripe · In-App Purchases · Google Maps
+**Design and release:** Figma-to-Flutter · App Store Connect · Google Play Console
 
-## Native Integrations — My Specialty
+## Native Integrations - My Specialty
 
-Most Flutter apps stop at the Dart layer. My work goes deeper:
+A lot of Flutter apps stay in Dart. My work often goes one step further and talks to the phone directly:
 
-- **FamilyControls, ManagedSettings & DeviceActivity (iOS)** — authorization flows, app shields, and restriction management from Flutter, including Shield and DeviceActivityMonitor app extensions
-- **NFC** — tag-based unlocking and verification flows on real devices
-- **Platform channels** — bridging Flutter with Swift/Kotlin when the platform demands it
+- **FamilyControls, ManagedSettings and DeviceActivity (iOS)** - authorization flows, app shields, and restriction management from Flutter, including Shield and DeviceActivityMonitor app extensions
+- **NFC** - tag-based unlocking and verification flows on real devices
+- **Platform channels** - bridging Flutter with Swift/Kotlin when the platform demands it
 
 ## GitHub Activity
 
@@ -120,7 +120,7 @@ Most Flutter apps stop at the Dart layer. My work goes deeper:
 
 ## Let's Connect
 
-If you are a startup, business owner, or entrepreneur looking for a Flutter developer who can take ownership of your app from concept to launch, let's discuss your project.
+If you're building an app and need a Flutter developer, feel free to reach out. I'm happy to talk through your idea and what it would take to build.
 
 - 🌐 Portfolio: [shawon-flutter.vercel.app](https://shawon-flutter.vercel.app)
 - 💼 LinkedIn: [Md. Erfan Hasnat](https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a)
@@ -129,4 +129,4 @@ If you are a startup, business owner, or entrepreneur looking for a Flutter deve
 
 ---
 
-*Building thoughtful mobile experiences, one feature at a time.*
+*Building apps one feature at a time.*
