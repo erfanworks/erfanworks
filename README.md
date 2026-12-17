@@ -13,7 +13,7 @@ I'm a Flutter developer based in Dhaka, Bangladesh. I've spent 5 years building 
   <a href="https://play.google.com/store/apps/details?id=com.focuskey.myapp">
     <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" height="40" />
   </a>
-  <a href="https://shawon-flutter.vercel.app">
+  <a href="https://erfanworks.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a">
@@ -122,7 +122,7 @@ A lot of Flutter apps stay in Dart. My work often goes one step further and talk
 
 If you're building an app and need a Flutter developer, feel free to reach out. I'm happy to talk through your idea and what it would take to build.
 
-- 🌐 Portfolio: [shawon-flutter.vercel.app](https://shawon-flutter.vercel.app)
+- 🌐 Portfolio: [erfanworks.pages.dev](https://erfanworks.pages.dev)
 - 💼 LinkedIn: [Md. Erfan Hasnat](https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a)
 - 📧 Email: [ahshawon777@gmail.com](mailto:ahshawon777@gmail.com)
 - 📱 Focus Key: [App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452) · [Google Play](https://play.google.com/store/apps/details?id=com.focuskey.myapp)
