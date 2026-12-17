@@ -16,9 +16,6 @@ Many app projects fail not because the idea is bad, but because turning an idea 
   <a href="https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.upwork.com/freelancers/~0195c4912b0e4b973f">
-    <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
-  </a>
 </p>
 
 ## About Me
@@ -124,7 +121,7 @@ If you are a startup, business owner, or entrepreneur looking for a Flutter deve
 
 - 🌐 Portfolio: [shawon-flutter.vercel.app](https://shawon-flutter.vercel.app)
 - 💼 LinkedIn: [Md. Erfan Hasnat](https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a)
-- 🟢 Upwork: [Hire me on Upwork](https://www.upwork.com/freelancers/~0195c4912b0e4b973f) · [Book a consultation](https://www.upwork.com/services/consultation/development-it-md-erfan-2122366364959718719)
+- 📧 Email: [ahshawon777@gmail.com](mailto:ahshawon777@gmail.com)
 - 📱 Focus Key: [App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452)
 
 ---
