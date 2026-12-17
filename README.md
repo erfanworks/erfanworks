@@ -29,7 +29,7 @@ Many app projects fail not because the idea is bad, but because turning an idea 
 - 💳 Payments & maps: Stripe, in-app purchases, push notifications, and Google Maps integration
 - 🚀 I handle the full delivery cycle: build configuration, testing, and App Store / Google Play releases
 - 💬 Ask me about: Flutter, Dart, native iOS/Android integration, and store release workflows
-- 📍 Based in Cox's Bazar, Bangladesh
+- 📍 Based in Dhaka, Bangladesh
 
 ## What I Do
 
