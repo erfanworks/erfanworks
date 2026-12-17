@@ -4,11 +4,14 @@
 
 Many app projects fail not because the idea is bad, but because turning an idea into a reliable, scalable product takes the right technical decisions — from UI/UX to development, integration, testing, and launch. I'm a Software Engineer and Flutter App Developer with **5 years of professional experience** building high-quality iOS and Android applications. I specialize in converting product ideas, Figma designs, and business requirements into complete mobile products.
 
-📱 **Focus Key – Stay Focused** is live on the App Store — built with Flutter, iOS FamilyControls/ManagedSettings, and NFC-based unlocking.
+📱 **Focus Key – Stay Focused** is live on the App Store and Google Play — built with Flutter, iOS FamilyControls/ManagedSettings, and NFC-based unlocking.
 
 <p>
   <a href="https://apps.apple.com/app/focus-key-stay-focused/id6775448452">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="40" />
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.focuskey.myapp">
+    <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" height="40" />
   </a>
   <a href="https://shawon-flutter.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -44,13 +47,13 @@ My approach is simple: understand the business problem, choose the right technic
 
 ### 📱 Focus Key – Stay Focused
 
-A focus app that helps users manage distractions through app restrictions and focus sessions — live on the App Store.
+A focus app that helps users manage distractions through app restrictions and focus sessions — live on the App Store and Google Play.
 
 - Integrated **iOS FamilyControls & ManagedSettings** for app shielding and restriction flows, with DeviceActivity and Shield app extensions
 - Built **NFC-based unlocking** and push notification workflows
-- Handled testing, deployment, and the **App Store release**
+- Handled testing, deployment, and the **App Store and Google Play releases**
 
-[View on the App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452) · [Source & case study](https://github.com/erfanworks/focus-key-nfc-app)
+[View on the App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452) · [Google Play](https://play.google.com/store/apps/details?id=com.focuskey.myapp) · [Source & case study](https://github.com/erfanworks/focus-key-nfc-app)
 
 ### 🔒 Locked In: App Blocker & Focus App
 
@@ -122,7 +125,7 @@ If you are a startup, business owner, or entrepreneur looking for a Flutter deve
 - 🌐 Portfolio: [shawon-flutter.vercel.app](https://shawon-flutter.vercel.app)
 - 💼 LinkedIn: [Md. Erfan Hasnat](https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a)
 - 📧 Email: [ahshawon777@gmail.com](mailto:ahshawon777@gmail.com)
-- 📱 Focus Key: [App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452)
+- 📱 Focus Key: [App Store](https://apps.apple.com/app/focus-key-stay-focused/id6775448452) · [Google Play](https://play.google.com/store/apps/details?id=com.focuskey.myapp)
 
 ---
 
